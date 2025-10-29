@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:src="@drawable/cosmic_app_bg"
+        android:scaleType="centerCrop"
+        android:layout_height="match_parent"/>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="1:1"
+        android:id="@+id/container1"
+        android:padding="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_height="0dp">
+
+
+
+
+
+
+
+        <com.example.cosmic.view_element.MyCircularProgressBar
+            android:layout_width="match_parent"
+            android:padding="30dp"
+            android:layout_height="match_parent"
+            android:id="@+id/myProgressBar"
+            android:layout_centerInParent="true"
+            tools:ignore="ObsoleteLayoutParam" />
+
+
+    </FrameLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:id="@+id/appLogo"
+        app:layout_constraintTop_toTopOf="@id/container1"
+        app:layout_constraintBottom_toBottomOf="@id/container1"
+        app:layout_constraintStart_toStartOf="@id/container1"
+        app:layout_constraintEnd_toEndOf="@id/container1"
+        android:src="@drawable/ic_cosmo_app"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:textSize="18sp"
+        android:text="© Qurbonov Shaxriyor 2025"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/container1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_height="wrap_content"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

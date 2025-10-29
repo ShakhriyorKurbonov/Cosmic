@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/blur_rec_28"
+    android:layout_height="wrap_content">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="26dp"
+        android:layout_width="60dp"
+        app:strokeWidth="2dp"
+        app:cardElevation="8dp"
+        android:id="@+id/imageContainer"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:cardCornerRadius="360dp"
+        android:layout_height="60dp">
+
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:id="@+id/image"
+            android:scaleType="centerCrop"
+            tools:src="@drawable/earth"
+            android:layout_height="match_parent"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:background="@drawable/profile_ellipse"
+            android:layout_height="match_parent"/>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        tools:text="Mercury"
+        android:textColor="@color/blue_1"
+        android:textSize="24sp"
+        android:id="@+id/planetNametv"
+        android:fontFamily="@font/figtree_extrabold"
+        app:layout_constraintTop_toTopOf="@id/imageContainer"
+        app:layout_constraintStart_toEndOf="@id/imageContainer"
+        android:layout_marginStart="12dp"
+        android:layout_height="wrap_content"/>
+    
+    <ImageView
+        android:layout_width="24dp"
+        android:id="@+id/favoriteBtn"
+        android:src="@drawable/ic_check_favorite"
+        app:layout_constraintTop_toTopOf="@id/imageContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="23dp"
+        android:layout_height="24dp"/>
+
+    <TextView
+        android:layout_width="0dp"
+        tools:text="Mercury is the smallest planet in the Solar System and the closest to the Sun."
+        android:fontFamily="@font/figtree_regular"
+        android:textSize="16sp"
+        android:id="@+id/planetTitleTv"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/planetNametv"
+        app:layout_constraintStart_toStartOf="@id/planetNametv"
+        app:layout_constraintEnd_toStartOf="@id/favoriteBtn"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/planetTitleTv"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/favoriteBtn"
+        android:id="@+id/toDetailsContainer"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:text="@string/fragment_home_details"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:layout_marginEnd="4dp"
+            android:layout_gravity="center_vertical"
+            android:fontFamily="@font/figtree_bold"
+            android:layout_height="wrap_content"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:src="@drawable/ic_details"
+            android:layout_height="24dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

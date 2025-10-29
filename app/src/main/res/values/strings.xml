@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Cosmic</string>
+    <string name="fragment_sign_in_sign_in">Sign in</string>
+    <string name="fragment_sign_in_email">Email</string>
+    <string name="fragment_sign_in_password">Password</string>
+    <string name="fragment_sign_in_forgot_password">Forgot Password</string>
+    <string name="fragment_sign_in_or_sign_in_using">or sign in using</string>
+    <string name="fragment_sign_in_don_t_have_an_account">Don’t have an account?</string>
+    <string name="fragment_sign_in_sign_up">Sign Up</string>
+    <string name="fragment_sign_in_full_name">Full name</string>
+    <string name="fragment_sign_up_or_sign_in_using">or sign in using</string>
+    <string name="fragment_home_milky_way">Milky Way</string>
+    <string name="fragment_home_solar_system">Solar System</string>
+    <string name="settings">Settings</string>
+    <string name="telegram">Telegram</string>
+    <string name="call">Call</string>
+    <string name="fragment_home_planet_of_the_day">Planet of the day</string>
+    <string name="fragment_home_details">Details</string>
+    <string name="retry">retry</string>
+    <string name="esc_velocity_n_km_s">Esc. Velocity\n(km/s)</string>
+    <string name="mass_1024kg">Mass\n(1024kg)</string>
+    <string name="gravity_n_m_s2">Gravity\n(m/s2)</string>
+    <string name="day_n_hours">Day\n(hours)</string>
+    <string name="mean_ntemp_c">Mean\nTemp (C)</string>
+    <string name="distance_from_nsun_106_km">Distance\n(%s)</string>
+    <string name="favorite">Favorite</string>
+    <string name="home">Home</string>
+    <string name="more">More</string>
+    <string name="fragment_profile_my_profile">My profile</string>
+    <string name="fragment_profile_space_adventurer">Space adventurer</string>
+    <string name="fragment_profile_show_planetary_progress">Show planetary progress</string>
+    <string name="percent">%.1f%%</string>
+    <string name="bio">Bio</string>
+    <string name="fragment_update_profile_save">Save</string>
+    <string name="default_web_client_id">137783985343-t6npbhhakvkvlhc87sqg2fb4gj044mom.apps.googleusercontent.com</string>
+</resources>

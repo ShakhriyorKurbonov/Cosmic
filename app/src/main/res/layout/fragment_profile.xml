@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:src="@drawable/cosmic_app_bg"
+        android:scaleType="centerCrop"
+        android:layout_height="match_parent"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:id="@+id/viewContainer"
+        android:layout_height="match_parent">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:id="@+id/appBarContainer"
+            app:layout_constraintTop_toTopOf="parent"
+            android:background="@drawable/blur_rec_28"
+            android:layout_height="wrap_content">
+
+
+            <ImageView
+                android:layout_width="48dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="50dp"
+                android:layout_marginStart="24dp"
+                android:background="@drawable/icon_ellipse_bg"
+                android:src="@drawable/ic_back"
+                android:padding="12dp"
+                android:id="@+id/back"
+                android:layout_marginBottom="18dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_height="48dp"/>
+
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="@string/fragment_profile_my_profile"
+                android:textColor="@color/white"
+                android:layout_marginTop="-4dp"
+                android:id="@+id/appBarTxt"
+                app:layout_constraintTop_toTopOf="@id/back"
+                app:layout_constraintBottom_toBottomOf="@id/back"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:textSize="24sp"
+                android:fontFamily="@font/figtree_extrabold"
+                android:layout_height="wrap_content"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            app:layout_constraintTop_toBottomOf="@id/appBarContainer"
+            android:layout_marginHorizontal="24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_height="0dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:id="@+id/profileContainer"
+                android:layout_marginTop="24dp"
+                app:layout_constraintTop_toTopOf="parent"
+                android:background="@drawable/blur_rec_28"
+                android:layout_height="wrap_content"
+                tools:ignore="MissingConstraints">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="64dp"
+                    app:strokeWidth="2dp"
+                    app:cardElevation="8dp"
+                    android:id="@+id/profileImageContainer"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    android:layout_marginVertical="24dp"
+                    android:layout_marginStart="17dp"
+                    app:cardCornerRadius="360dp"
+                    android:layout_height="64dp">
+
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:id="@+id/profileImage"
+                        android:scaleType="centerCrop"
+                        tools:src="@drawable/pearson_image_exp"
+                        android:layout_height="match_parent"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:background="@drawable/profile_ellipse"
+                        android:layout_height="match_parent"/>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    app:layout_constraintTop_toTopOf="@id/profileImageContainer"
+                    app:layout_constraintStart_toEndOf="@id/profileImageContainer"
+                    android:layout_marginStart="10dp"
+                    tools:text="Arthur Dent"
+                    android:id="@+id/profileNameTv"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/figtree_extrabold"
+                    android:layout_marginTop="12dp"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    app:layout_constraintBottom_toBottomOf="@id/profileImageContainer"
+                    android:layout_marginBottom="12dp"
+                    app:layout_constraintStart_toEndOf="@id/profileImageContainer"
+                    android:layout_marginStart="10dp"
+                    android:text="@string/fragment_profile_space_adventurer"
+                    android:textColor="@color/white"
+                    android:id="@+id/bioTv"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/figtree_regular"
+                    android:layout_marginTop="12dp"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="34dp"
+                    android:src="@drawable/ic_edit"
+                    android:padding="6dp"
+                    android:id="@+id/editProfile"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="21dp"
+                    android:layout_marginEnd="21dp"
+                    android:layout_height="34dp"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_marginTop="24dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:background="@drawable/blur_rec_28"
+                app:layout_constraintTop_toBottomOf="@id/profileContainer"
+                android:layout_height="wrap_content">
+
+                <Switch
+                    android:layout_width="wrap_content"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:id="@+id/progressSwitch"
+                    android:layoutDirection="rtl"
+                    android:checked="true"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="24dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/figtree_medium"
+                    android:textSize="14sp"
+                    android:trackTint="@color/progress_switch_color"
+                    android:thumbTint="#091522"
+                    android:layout_marginBottom="32dp"
+                    app:layout_constraintBottom_toTopOf="@id/progressContainer"
+                    android:text="@string/fragment_profile_show_planetary_progress"
+                    android:layout_height="wrap_content"
+                    tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressSwitch"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginBottom="25dp"
+                    android:layout_marginStart="24dp"
+                    android:id="@+id/progressContainer"
+                    android:layout_marginEnd="43dp"
+                    app:layout_constraintDimensionRatio="1:1"
+                    android:layout_height="0dp">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:id="@+id/pointsView"
+                        android:layout_height="match_parent">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            app:layout_constraintTop_toTopOf="parent"
+                            android:id="@+id/text"
+                            android:text="Personal \nprogress"
+                            android:textSize="21sp"
+                            android:textColor="@color/white"
+                            android:fontFamily="@font/figtree_extrabold"
+                            app:layout_constraintBottom_toTopOf="@id/pointsTv"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintVertical_chainStyle="packed"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            tools:text="87.1%"
+                            android:textColor="#859AF4"
+                            android:textSize="64dp"
+                            android:text="@string/percent"
+                            android:fontFamily="@font/figtree_extrabold"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/text"
+                            android:id="@+id/pointsTv"
+                            android:layout_height="wrap_content"/>
+
+
+                        <com.example.cosmic.view_element.PointsProgressBar
+                            android:layout_height="match_parent"
+                            android:layout_width="match_parent"
+                            android:id="@+id/pointsProgress"
+                            />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+                    <include
+                        android:id="@+id/pointsError"
+                        android:layout_gravity="center"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        layout="@layout/view_error"/>
+                    <include
+                        android:id="@+id/pointsDataProgress"
+                        android:layout_gravity="center"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        layout="@layout/view_progress"/>
+
+
+                </FrameLayout>
+
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <include
+        android:id="@+id/error"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        layout="@layout/view_error"/>
+    <include
+        android:id="@+id/progress"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        layout="@layout/view_progress"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

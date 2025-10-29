@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "137783985343",
+    "project_id": "cosmic-f026b",
+    "storage_bucket": "cosmic-f026b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137783985343:android:5dd24a7d88e113b864b20a",
+        "android_client_info": {
+          "package_name": "com.example.cosmic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "137783985343-29ihdu8sjqp264v2nf6pv5mebnvdin2i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cosmic",
+            "certificate_hash": "67cec0bf538dad744c5c5cd6f8ae4ef33fc5e101"
+          }
+        },
+        {
+          "client_id": "137783985343-t6npbhhakvkvlhc87sqg2fb4gj044mom.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC501N8mf6h28tilzK-cTFPhyrCsv09fqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "137783985343-t6npbhhakvkvlhc87sqg2fb4gj044mom.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

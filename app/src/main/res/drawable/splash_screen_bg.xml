@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/white" />
+
+    <item android:gravity="center">
+        <bitmap android:src="@drawable/cosmic_app_bg"
+            android:gravity="fill" />
+    </item>
+
+    <item>
+        <bitmap
+            android:src="@drawable/ic_cosmo_app"
+            android:gravity="center" />
+    </item>
+</layer-list>

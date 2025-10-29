@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:src="@drawable/cosmic_app_bg"
+        android:scaleType="centerCrop"
+        android:layout_height="match_parent"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:id="@+id/viewContainer"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="36dp"
+            android:layout_marginStart="24dp"
+            android:src="@drawable/ic_back"
+            android:layout_height="24dp"
+            android:id="@+id/back"
+            app:tint="@color/blue_1" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="120dp"
+            app:strokeWidth="2dp"
+            app:cardElevation="8dp"
+            android:id="@+id/profileImageContainer"
+            app:layout_constraintTop_toBottomOf="@id/back"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginVertical="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:cardCornerRadius="360dp"
+            android:layout_height="120dp">
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:id="@+id/profileImage"
+                android:scaleType="centerCrop"
+                tools:src="@drawable/pearson_image_exp"
+                android:layout_height="match_parent"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:background="@drawable/profile_ellipse"
+                android:layout_height="match_parent"/>
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_gravity="center"
+                android:id="@+id/imageProgress"
+                android:layout_height="wrap_content"/>
+
+            <ImageView
+                android:layout_width="42dp"
+                android:background="@drawable/icon_ellipse_bg"
+                android:src="@drawable/outline_add_24"
+                android:id="@+id/addImage"
+                android:layout_gravity="center"
+                android:layout_height="42dp"/>
+            
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:id="@+id/pearsonNameTv"
+            android:fontFamily="@font/figtree_bold"
+            tools:text="Arthur Dent"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:layout_constraintTop_toBottomOf="@id/profileImageContainer"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:fontFamily="@font/figtree_regular"
+            app:layout_constraintTop_toBottomOf="@id/pearsonNameTv"
+            app:layout_constraintStart_toStartOf="@id/pearsonNameTv"
+            app:layout_constraintEnd_toEndOf="@id/pearsonNameTv"
+            android:id="@+id/bioTv"
+            tools:text="Space adventurer"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:background="@drawable/blur_rec_stroke_profile_et"
+            android:layout_marginHorizontal="24dp"
+            app:layout_constraintTop_toBottomOf="@id/bioTv"
+            android:layout_marginTop="36dp"
+            android:hint="@string/fragment_sign_in_full_name"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_1"
+            android:paddingStart="16dp"
+            android:id="@+id/editPearsonName"
+            android:inputType="textPersonName"
+            android:layout_height="60dp"
+            tools:ignore="RtlSymmetry" />
+        <EditText
+            android:layout_width="match_parent"
+            android:background="@drawable/blur_rec_stroke_profile_et"
+            android:layout_marginHorizontal="24dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_1"
+            android:paddingStart="16dp"
+            android:hint="@string/bio"
+            app:layout_constraintTop_toBottomOf="@id/editPearsonName"
+            android:layout_marginTop="16dp"
+            android:id="@+id/editBio"
+            android:layout_height="60dp"
+            tools:ignore="RtlSymmetry" />
+
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="match_parent"
+            android:layout_marginHorizontal="56dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginBottom="60dp"
+            android:text="@string/fragment_update_profile_save"
+            android:textAllCaps="false"
+            android:textSize="24sp"
+            android:id="@+id/saveBtn"
+            android:fontFamily="@font/figtree_bold"
+            android:background="@drawable/button_bg_44"
+            app:backgroundTint="@null"
+            android:layout_height="60dp"/>
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            app:layout_constraintTop_toTopOf="@id/saveBtn"
+            app:layout_constraintBottom_toBottomOf="@id/saveBtn"
+            app:layout_constraintStart_toStartOf="@id/saveBtn"
+            android:id="@+id/buttonProgress"
+            app:layout_constraintEnd_toEndOf="@id/saveBtn"
+            android:layout_height="wrap_content"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

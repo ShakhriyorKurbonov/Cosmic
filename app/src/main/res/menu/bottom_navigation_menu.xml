@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/homeFragment"
+        android:title="@string/home"
+        android:icon="@drawable/tab_icon"
+        />
+    <item android:id="@+id/favoriteFragment"
+        android:title="@string/favorite"
+        android:icon="@drawable/ic_bottom_nav_favorite"
+        />
+    <item android:id="@+id/moreFragment"
+        android:title="@string/more"
+        android:icon="@drawable/ic_more"/>
+</menu>
